@@ -1,0 +1,3 @@
+[submodule "cyberbricks/vendor/CyberBrick_Controller_Core"]
+	path = cyberbricks/vendor/CyberBrick_Controller_Core
+	url = https://github.com/CyberBrick-Official/CyberBrick_Controller_Core.git
