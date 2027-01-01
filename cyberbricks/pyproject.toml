@@ -5,3 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
+
+[tool.pyright]
+stubPath = "typings"
+extraPaths = ["typings"]
+pythonVersion = "3.13"
+reportMissingModuleSource = false

@@ -1,0 +1,13 @@
+{
+  "python.defaultInterpreterPath": "/Users/fabian/Library/Application Support/Code/User/globalStorage/markpekar.mpyflow/venv/bin/python",
+  "python.analysis.stubPath": "/Users/fabian/Library/Application Support/Code/User/globalStorage/markpekar.mpyflow/typings/micropython-stdlib-stubs",
+  "python.analysis.extraPaths": [
+    "/Users/fabian/Library/Application Support/Code/User/globalStorage/markpekar.mpyflow/typings/micropython-stdlib-stubs"
+  ],
+  "python.analysis.typeshedPaths": [
+    "/Users/fabian/Library/Application Support/Code/User/globalStorage/markpekar.mpyflow/typings/micropython-stdlib-stubs"
+  ],
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingModuleSource": "none"
+  }
+}
